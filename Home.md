@@ -1,1 +1,2 @@
-Welcome to the Ecoland wiki!
+Welcome to the Ecoland: Econews wiki!
+
