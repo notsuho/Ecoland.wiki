@@ -3,9 +3,21 @@ Welcome to the Ecoland: Econews wiki!
 
 # Table of Contents
 
-<img width="698" height="332" alt="image" src="https://github.com/user-attachments/assets/f182c8b2-d880-43ac-a0cf-9a3ff054e00e" />
 
+Ecoland:Econews 
 
-## References
+Game story
 
-Katsaounidou, A., Vrysis, L., Kotsakis, R., Dimoulas, C., & Veglis, A. (2019). MAthE the Game: A Serious Game for Education and Training in News Verification. Education Sciences, 9(2), 155. https://doi.org/10.3390/educsci9020155
+A serious game named Ecoland is developed to increase awareness of climate change. The story is based in the fictional city named Climore. In the game the player act as the advisor who will tackle multifaceted climate and environmental challenges currently surrounding the fictional city. The game consists of multiple game loops and smaller challenges designed as minigames. One such minigame is Econews  - a climate news annotation minigame; the aim of this minigame is both to 1) inform and educate players about relevant news on climate, sustainability, and environment, and 2) collect research data about the news by asking players to categorize them in predefined categories or topics. The idea of the Econews minigame is in more detailed described here 
+
+https://github.com/UXLAB-OULU/Econews
+
+In Econews, a virtual animal assists the player in annotating the climate news and makes the experience more fun and engaging. 
+
+The conceptual version of the interactive game can be found in Figma. The implementation of the functional game using Unity is currently ongoing. 
+
+(Target User: Anyone who is interested in climate change, environmental sustainability, and has an interest in games, youth 16+and adults) 
+
+Game design 
+
+Design Documentation
