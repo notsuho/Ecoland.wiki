@@ -1,6 +1,6 @@
 [INTERACT Research Group](https://interact.oulu.fi/)
 
-[Econews](https://github.com/UXLAB-OULU/Econews)
+[Econews UXLAB Oulu](https://github.com/UXLAB-OULU/Econews)
 
 [Dorina Rajanen](https://interact.oulu.fi/dorina-rajanen)
 
