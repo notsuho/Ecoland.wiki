@@ -1,4 +1,4 @@
-# Ecoland: Econews Design Documentation
+# Ecoland: Econews Documentation
 
 ## Game story
 
