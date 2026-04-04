@@ -20,6 +20,8 @@ Game design
 [Econews Design](https://github.com/notsuho/Ecoland/wiki/Econews-Design)
 
 
+***
+### Contributors
 Anjalee Wanigarathne (AW) – concept creator, game story creator, designer, consultant (2024-) 
 
 Aleksi Kantola (AK) - designer, developer (2026-) 
