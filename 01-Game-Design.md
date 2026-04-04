@@ -14,11 +14,11 @@ The prototype created by the consultant (Anjalee) of the project for her master�
 To generate new ideas for improving the prototype, the Design and documentation team of the project group held a brainstorming session to discuss possible solutions and ways to implement ideas from the thesis into the final product.
  The existing implications for game design in the existing prototype suggest that the events appear to the user as a function of time. The user waits, events and disasters appear, as well as the user’s projects in the game world progress. For this purpose, three styles were proposed based on existing video games.
 
-### The first (time shift), is based on mobile games such as Clash of Clans, and in this, the time in the game progresses 1:1 with the flow of real time. This favors a longer-term gameplay experience with short daily gameplay sessions. A shorter timeframe can also work for this model, such as having an hour match a certain amount of time, such as a couple of days in-game. However, it makes for check-in-based gameplay, which may not be desirable.  
+**The first (time shift)**, is based on mobile games such as Clash of Clans, and in this, the time in the game progresses 1:1 with the flow of real time. This favors a longer-term gameplay experience with short daily gameplay sessions. A shorter timeframe can also work for this model, such as having an hour match a certain amount of time, such as a couple of days in-game. However, it makes for check-in-based gameplay, which may not be desirable.  
 
-### The second option discussed is inspired by many management games, such as the example case of Cyber Knights Flashpoint. This solution would be to make the passage of time in the game manually controllable by the user at their leisure. Skip to completed buildings and deal with events when they pop up. 
+**The second** option discussed is inspired by many management games, such as the example case of Cyber Knights Flashpoint. This solution would be to make the passage of time in the game manually controllable by the user at their leisure. Skip to completed buildings and deal with events when they pop up. 
 
-### Thirdly (Episodic), and slightly more out of the box version would be to make the events player accessible to “episodes” with light narrative events, scripted events, and happenings. This would come with random events, even when an episode is not active, in accordance with the secondary gameplay loop described in the thesis.
+**Thirdly (Episodic)**, and slightly more out of the box version would be to make the events player accessible to “episodes” with light narrative events, scripted events, and happenings. This would come with random events, even when an episode is not active, in accordance with the secondary gameplay loop described in the thesis.
 
 For Econews, the minigames menu somewhat already exists in the prototype and accommodates the addition of a fifth minigame in the form of Econews with very little need for revamp.
  
@@ -30,10 +30,10 @@ The improvement itself will have three key inspirations to guide the full implem
 3. User testing
 
 Due to time constraints, the prototype will be built based on the first two principles alone. According to the thesis in question, the four key concepts are:
-> Facilitate initial engagement and climate communication: introduce climate  change-related challenges through accessible and visually interactive gameplay to create curiosity and attract players to the topic of sustainability.
-> Support learning and awareness of climate change: enable players to acquire  fundamental knowledge on climate science, sustainability, mitigation/adaptation strategies through interactive challenges, minigames, and narratives.
-> Provide simulated environments for experiential learning: allow players to  explore real-world climate scenarios through the game, encouraging critical  thinking, problem-solving and reflection on the environmental, social and  economic impacts of different decisions.
-> Encourage active reflection and deliberation: empower players to embrace  values and knowledge obtained through the game, inspiring real-life behavior 
+> * Facilitate initial engagement and climate communication: introduce climate  change-related challenges through accessible and visually interactive gameplay to create curiosity and attract players to the topic of sustainability.
+> * Support learning and awareness of climate change: enable players to acquire  fundamental knowledge on climate science, sustainability, mitigation/adaptation strategies through interactive challenges, minigames, and narratives.
+> * Provide simulated environments for experiential learning: allow players to  explore real-world climate scenarios through the game, encouraging critical  thinking, problem-solving and reflection on the environmental, social and  economic impacts of different decisions.
+> * Encourage active reflection and deliberation: empower players to embrace  values and knowledge obtained through the game, inspiring real-life behavior 
 and actions.
 
 
