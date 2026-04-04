@@ -17,7 +17,7 @@ Game design
 ## Design Documentation
 
 
-
+[Econews Design](https://github.com/notsuho/Ecoland/wiki/Econews-Design)
 
 
 Anjalee Wanigarathne (AW) – concept creator, game story creator, designer, consultant (2024-) 
