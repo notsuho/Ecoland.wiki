@@ -1,48 +1,46 @@
-
-
+Game Loop Design Documentation By Design and Documentation Team (AK & MA)
 
 1. What the user is doing with bullet points
 2. Not just the text
 
 
-Game Loop Design Documentation
-By Design and Documentation Team (AK & MA)
-1.	Discussion of the existing prototype 
+
+# Discussion of the existing prototype 
 The prototype created by the consultant (Anjalee) of the project for her master’s thesis will serve as both the basis and a guideline for the improvement project. As it stands, it is less a play experience but more a tour of the features in a theorized tablet game. It does include the entire tutorial sequence with dialogue, some interaction with the characters of the game, and a small touch into the main gameplay loop as well as the minigame selection available to the player. However, based on what is shown of the main loop, some things regarding how it is supposed to work in the grand scheme of things, so some revision may be required. Additionally, a client representative mentioned in the kickoff meeting that some intractability could be added to the tutorial, such as dialogue options. This can be considered a “nice to have” feature.
 
  
 
-2.	Ideas for improvement and gameplay solutions
+# Ideas for improvement and gameplay solutions
 To generate new ideas for improving the prototype, the Design and documentation team of the project group held a brainstorming session to discuss possible solutions and ways to implement ideas from the thesis into the final product.
- The existing implications for game design in the existing prototype suggest that the events appear to the user as a function of time. The user waits, events and disasters appear, as well as the user’s projects in the game world progress. For this purpose, three styles were proposed based on existing video games. 
-The first (time shift), is based on mobile games such as Clash of Clans, and in this, the time in the game progresses 1:1 with the flow of real time. This favors a longer-term gameplay experience with short daily gameplay sessions. A shorter timeframe can also work for this model, such as having an hour match a certain amount of time, such as a couple of days in-game. However, it makes for check-in-based gameplay, which may not be desirable.  
- The second option discussed is inspired by many management games, such as the example case of Cyber Knights Flashpoint. This solution would be to make the passage of time in the game manually controllable by the user at their leisure. Skip to completed buildings and deal with events when they pop up. 
-Thirdly (Episodic), and slightly more out of the box version would be to make the events player accessible to “episodes” with light narrative events, scripted events, and happenings. This would come with random events, even when an episode is not active, in accordance with the secondary gameplay loop described in the thesis. 
+ The existing implications for game design in the existing prototype suggest that the events appear to the user as a function of time. The user waits, events and disasters appear, as well as the user’s projects in the game world progress. For this purpose, three styles were proposed based on existing video games.
+
+### The first (time shift), is based on mobile games such as Clash of Clans, and in this, the time in the game progresses 1:1 with the flow of real time. This favors a longer-term gameplay experience with short daily gameplay sessions. A shorter timeframe can also work for this model, such as having an hour match a certain amount of time, such as a couple of days in-game. However, it makes for check-in-based gameplay, which may not be desirable.  
+
+### The second option discussed is inspired by many management games, such as the example case of Cyber Knights Flashpoint. This solution would be to make the passage of time in the game manually controllable by the user at their leisure. Skip to completed buildings and deal with events when they pop up. 
+
+### Thirdly (Episodic), and slightly more out of the box version would be to make the events player accessible to “episodes” with light narrative events, scripted events, and happenings. This would come with random events, even when an episode is not active, in accordance with the secondary gameplay loop described in the thesis.
+
 For Econews, the minigames menu somewhat already exists in the prototype and accommodates the addition of a fifth minigame in the form of Econews with very little need for revamp.
  
 
-3.	Implications for the prototype and final product
+# Implications for the prototype and final product
 The improvement itself will have three key inspirations to guide the full implementation. 
-1. The Game design section of the project consultant’s thesis
+1.The Game design section of the project consultant’s thesis
 2. The Project Group’s experience with similar and even different games. 
 3. User testing
+
 Due to time constraints, the prototype will be built based on the first two principles alone. According to the thesis in question, the four key concepts are:
-	Facilitate initial engagement and climate communication: introduce climate 
-change-related challenges through accessible and visually interactive gameplay 
-to create curiosity and attract players to the topic of sustainability.
-	Support learning and awareness of climate change: enable players to acquire 
-fundamental knowledge on climate science, sustainability, mitigation/adaptation 
-strategies through interactive challenges, minigames, and narratives.
-	Provide simulated environments for experiential learning: allow players to 
-explore real-world climate scenarios through the game, encouraging critical 
-thinking, problem-solving and reflection on the environmental, social and 
-economic impacts of different decisions.
-	Encourage active reflection and deliberation: empower players to embrace 
-values and knowledge obtained through the game, inspiring real-life behavior 
+> Facilitate initial engagement and climate communication: introduce climate  change-related challenges through accessible and visually interactive gameplay to create curiosity and attract players to the topic of sustainability.
+> Support learning and awareness of climate change: enable players to acquire  fundamental knowledge on climate science, sustainability, mitigation/adaptation strategies through interactive challenges, minigames, and narratives.
+> Provide simulated environments for experiential learning: allow players to  explore real-world climate scenarios through the game, encouraging critical  thinking, problem-solving and reflection on the environmental, social and  economic impacts of different decisions.
+> Encourage active reflection and deliberation: empower players to embrace  values and knowledge obtained through the game, inspiring real-life behavior 
 and actions.
+
+
 The primary gameplay loop is described in the thesis on a high level as the player being presented with a set of tasks and challenges by the non-player characters according to their specialisms, and the player makes choices and sees their consequences. How this practically happens is not addressed. Based on this and the emphasis on Narrative and Engagement in the thesis, we believe that of our brainstormed solutions, the Clock control and the episode model may be the best solutions; however, there is a need to summarize that with the concept of the daily login evaluation mentioned in the thesis.
 For the prototype, this means the scope shall be a short simulation of some normal gameplay and one round of Econews. The aim is to have the prototype for the customer in the first week of march (before or on March 8th).
-4.	Game play and game loop in Figma prototype
+
+# Game play and game loop in Figma prototype
 When the Figma prototype starts, the player is prompted with two options first, Intro and Skip Intro. If the player presses Intro button
 Then the game enters into the introduction mode, where the player gets the background of the game scenario. Then the player can put the user id and select their avatar. Then the game proceeds into tutorial part where all the NPCs of the game introduce themselves. Once the player is done with this part, and agrees to go forward, then the game play tutorial begins, where the player gets the idea of available resources of Ecoland, starting a challenge, resources allocating to solve that challenge, then how to navigate the minigames and other necessary menus.
 
@@ -50,10 +48,10 @@ If the payer presses Skip Intro or ends the tutorial part, then the game lands t
  
 <img width="752" height="752" alt="image" src="https://github.com/user-attachments/assets/3e9b196f-6531-4275-a7f3-a82d103e3349" />
 
-Primary loop:
+### Primary loop:
 The primary game loop consists of two ways, firstly Daily challenges are provided to the player related to environment or Ecoland based on time shift concept described in Section 1, with time the types of challenges rotate, and according to the situation player takes necessary steps to solve that problem. On the other hand the episodic one concept described in section 1, where the player starts to play each episodes, then according to the player’s decision the gameplay proceeds, and story line /narratives continuous.
  
-Secondary loop:
+### Secondary loop:
 In the secondary game loop, the players have access to multiple minigames, each minigame comes with unique gameplay interactions, here the Econews feature is primarily implemented. The players have access to the minigames all the time, and by playing over and over they can accumulate points which can be used in solving other in game situations.
  
 
