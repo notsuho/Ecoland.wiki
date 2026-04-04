@@ -1,1 +1,1 @@
-Ecoland: Econews
+Ecoland: Econews Documentation
