@@ -1,8 +1,6 @@
-Welcome to the Ecoland: Econews wiki!
+# Ecoland:Econews Documentation
 
-Ecoland:Econews 
-
-Game story
+## Game story
 
 A serious game named Ecoland is developed to increase awareness of climate change. The story is based in the fictional city named Climore. In the game the player act as the advisor who will tackle multifaceted climate and environmental challenges currently surrounding the fictional city. The game consists of multiple game loops and smaller challenges designed as minigames. One such minigame is Econews  - a climate news annotation minigame; the aim of this minigame is both to 1) inform and educate players about relevant news on climate, sustainability, and environment, and 2) collect research data about the news by asking players to categorize them in predefined categories or topics. The idea of the Econews minigame is in more detailed described here 
 
@@ -16,10 +14,10 @@ The conceptual version of the interactive game can be found in Figma. The implem
 
 Game design 
 
-Design Documentation
+## Design Documentation
 
 
-# Game contributors 
+## Contributors 
 ***
 
 
