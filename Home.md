@@ -17,8 +17,7 @@ Game design
 ## Design Documentation
 
 
-## Contributors 
-***
+
 
 
 Anjalee Wanigarathne (AW) – concept creator, game story creator, designer, consultant (2024-) 
