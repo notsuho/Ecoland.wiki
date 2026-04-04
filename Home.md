@@ -12,12 +12,14 @@ The conceptual version of the interactive game can be found in Figma. The implem
 
 (Target User: Anyone who is interested in climate change, environmental sustainability, and has an interest in games, youth 16+and adults) 
 
-Game design 
 
-## Design Documentation
+***
 
+> [Game Design](https://github.com/notsuho/Ecoland/wiki/01-Game-Design)
 
-[Econews Design](https://github.com/notsuho/Ecoland/wiki/Econews-Design)
+> [Functional Game Development](https://github.com/notsuho/Ecoland/wiki/02-Functional-Game-Developmen)
+
+> [Econews Development](https://github.com/notsuho/Ecoland/wiki/03-Econews-Design-&-Development)
 
 
 ***
@@ -53,3 +55,4 @@ Publications: DR, AW
 
 
 
+> 
