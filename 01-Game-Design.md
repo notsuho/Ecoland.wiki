@@ -65,8 +65,7 @@ In this section is a closer inspection of desing choises made for the game and s
 **Game opening:**
 <img width="1298" height="598" alt="kuva" src="https://github.com/user-attachments/assets/7ca76963-4d19-42a3-8d86-93d0a0aecc15" />
 Shows on bootup every time. Features a standard  loading bar and a "Solarpunk" style city that is the end goal of the game and establishes the game's colour pallette. 
-
-
+/n
 **Opening screen:**
 <img width="1146" height="528" alt="kuva" src="https://github.com/user-attachments/assets/73cf1ed0-eb88-4e2b-9b9c-09446f15f420" />
 Resultant screen of the loading screen. This is the main opening screen. The buttons are prototype versions, in a later stage these are replaced by an "Enter Ecoland" button on regular boot up and a "Begin your journey" button.
