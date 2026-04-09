@@ -74,19 +74,46 @@ Shows on bootup every time. Features a standard  loading bar and a "Solarpunk" s
 <img width="1146" height="528" alt="kuva" src="https://github.com/user-attachments/assets/73cf1ed0-eb88-4e2b-9b9c-09446f15f420" />
 Resultant screen of the loading screen. This is the main opening screen. The buttons are prototype versions, in a later stage these are replaced by an "Enter Ecoland" button on regular boot up and a "Begin your journey" button.
 
+***
+
+**Intro screen 01:**
 <img width="1146" height="529" alt="kuva" src="https://github.com/user-attachments/assets/9b31a649-609a-4aab-bd47-4f8de0541ada" />
-Intro screen 01: The beginning of the game intro sequence. This screen introduces the first NPC: Governor Stone. The wise but weary governor of Climore
+The beginning of the game intro sequence. This screen introduces the first NPC: Governor Stone. The wise but weary governor of Climore
 
+***
+
+**Intro screen 02:**
 <img width="1145" height="526" alt="kuva" src="https://github.com/user-attachments/assets/21792ef0-fcb9-49fc-a492-ec0f60a216f2" />
-Intro screen 02: This screen establishes the main conflict of the game's narrative: Climore is in a multi-faceted eco-crisis and the player character is hired as an ecological advisor to save the city.
+This screen establishes the main conflict of the game's narrative: Climore is in a multi-faceted eco-crisis and the player character is hired as an ecological advisor to save the city.
 
+***
+
+**Intro screen 03:**
 <img width="1141" height="525" alt="kuva" src="https://github.com/user-attachments/assets/dfb8b73e-02e9-42b6-8896-09ac93d858c7" />
-Intro screen 03: 
 
+***
+
+**Avatar creation screen:**
 <img width="1147" height="527" alt="kuva" src="https://github.com/user-attachments/assets/fe2e58a5-627c-4bb8-b92f-c64d0859e0d5" />
-Avatar creation screen:
 
+For the purposes of demonstration the avatar is named Abbeys from this point on.
 
 ### Tutorial Sequence
 
-   
+**Tutorial screen 01**
+ 
+<img width="1013" height="466" alt="kuva" src="https://github.com/user-attachments/assets/bcacd6e2-0a82-4c83-8268-bdfefb6fd819" />
+
+This is the start of the tutorial sequence
+
+***
+
+**Tutorial screen 02**
+<img width="1015" height="468" alt="kuva" src="https://github.com/user-attachments/assets/48c46671-90b8-4ccf-9c4d-518478e650c7" />
+This screen introduces the player avatar's interaction with the world to the player
+
+***
+
+**Tutorial screen 03: The introduction**
+<img width="1015" height="466" alt="kuva" src="https://github.com/user-attachments/assets/30df6b45-6a5e-401f-9c6a-d18e163539f5" />
+This scene introduces the rest of the core Non-Player-Character cast.
