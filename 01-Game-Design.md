@@ -96,7 +96,7 @@ This screen establishes the main conflict of the game's narrative: Climore is in
 **Avatar creation screen:**
 <img width="1147" height="527" alt="kuva" src="https://github.com/user-attachments/assets/fe2e58a5-627c-4bb8-b92f-c64d0859e0d5" />
 
-For the purposes of demonstration the avatar is named Abbeys from this point on.
+For the purposes of demonstration the avatar is named Abbeys and has an avatar of a brown haired woman in a suit from this point on.
 
 ### Tutorial Sequence
 
