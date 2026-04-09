@@ -51,9 +51,10 @@ If the payer presses Skip Intro or ends the tutorial part, then the game lands t
 <img width="752" height="752" alt="image" src="https://github.com/user-attachments/assets/3e9b196f-6531-4275-a7f3-a82d103e3349" />
 
 ### Primary loop:
-The primary game loop consists of two ways, firstly Daily challenges are provided to the player related to environment or Ecoland based on time shift concept described in Section 1, with time the types of challenges rotate, and according to the situation player takes necessary steps to solve that problem. On the other hand the episodic one concept described in section 1, where the player starts to play each episodes, then according to the player’s decision the gameplay proceeds, and story line /narratives continuous.
+The primary game loop consists of two ways, firstly Daily challenges are provided to the player related to environment or Ecoland based on time shift concept described in earlier, with time the types of challenges rotate, and according to the situation displayed, the player takes necessary steps to solve that problem. On the other hand the episodic one concept described in section 1, where the player starts to play each episodes, then according to the player’s decision the gameplay proceeds, and story line /narratives continuous.
  
 ### Secondary loop:
 In the secondary game loop, the players have access to multiple minigames, each minigame comes with unique gameplay interactions, here the Econews feature is primarily implemented. The players have access to the minigames all the time, and by playing over and over they can accumulate points which can be used in solving other in game situations.
  
-
+# Dissection of the design:
+In this section is a closer inspection of desing choises made for the game and some of the reasoning behind these choices
