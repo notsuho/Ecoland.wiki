@@ -47,6 +47,8 @@ When the Figma prototype starts, the player is prompted with two options first, 
 Then the game enters into the introduction mode, where the player gets the background of the game scenario. Then the player can put the user id and select their avatar. Then the game proceeds into tutorial part where all the NPCs of the game introduce themselves. Once the player is done with this part, and agrees to go forward, then the game play tutorial begins, where the player gets the idea of available resources of Ecoland, starting a challenge, resources allocating to solve that challenge, then how to navigate the minigames and other necessary menus.
 
 If the payer presses Skip Intro or ends the tutorial part, then the game lands to the home menu.
+
+
  
 <img width="752" height="752" alt="image" src="https://github.com/user-attachments/assets/3e9b196f-6531-4275-a7f3-a82d103e3349" />
 
