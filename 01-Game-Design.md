@@ -199,9 +199,9 @@ Challenge introduction
 
 ***
 
-**Main gameplay**
+### Main gameplay
 
 
-**Episodes**
+### Episodes
 
-**Additional challenges**
+### Additional challenges
