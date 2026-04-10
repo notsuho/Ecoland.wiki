@@ -179,8 +179,9 @@ It intended that, progressing through the episodes alters the buildings to match
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/476aebd1-007d-4289-b219-d8abd01cb3ca" />    
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/618a4a3d-4efb-4a05-a197-b7c5eaeb028f" />
 <br/>
+<br/>
 Resources
-
+<br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/ba552486-8c06-46b8-8ef6-747d4575bb83" />
 
 Challenge introduction
