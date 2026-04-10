@@ -169,4 +169,39 @@ The governor sets up the tutorial sequence in narrative.
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/5ad28f5d-249a-465c-936a-5edc97e2dbc0" />
 <br/>
 This serves as the player's introduction to the main screen of the the game. It features a stylized representation of Climore with several big areas representing the key areas of a city such as the city center, the local industries and the farmland around the city. These serve as clickable icons to represent these functions in gameplay. These and the city map itself change as a function of gameplay and the story. 
-It intended that, progressing through the episodes alters the buildings to match choices, such as creating solar or wind farms or the filth floating in down the river incrementally dissapearing once both water purification plant is at a sufficient level and the pollutants upstream are dealt wth. This function is not implemented at the moment of writing, but would  
+It intended that, progressing through the episodes alters the buildings to match choices, such as creating solar or wind farms or the filth floating in down the river incrementally dissapearing once both water purification plant is at a sufficient level and the pollutants upstream are dealt wth. This function is not implemented at the moment of writing. It will serve as a way for a player to understand their progress visually.
+<br/>
+<br/>
+ ** 
+<br/>
+**Gameplay introduction**
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/476aebd1-007d-4289-b219-d8abd01cb3ca" />    
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/618a4a3d-4efb-4a05-a197-b7c5eaeb028f" />
+<br/>
+Resources
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/ba552486-8c06-46b8-8ef6-747d4575bb83" />
+
+Challenge introduction
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/8b224e7d-9530-4bae-9865-8d0d42adf41e" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/c793110e-a4c0-4d9a-9f42-7537de1331ba" />
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/16b1189b-1160-4f23-91e7-3995de5d882d" />
+
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/ebe900bc-0e90-4612-8520-74f46f5c1661" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/25f3cb08-f6a7-4104-8350-8eacd4686600" />
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/2d3e005f-3d8c-4b3b-9f0e-02c7db91223f" />
+<br/>
+<img width="1109" height="511" alt="kuva" src="https://github.com/user-attachments/assets/e981faf2-0ef9-4050-baae-1f398b4f865b" />
+
+***
+
+**Main gameplay**
+
+
+**Episodes**
+
+**Additional challenges**
