@@ -63,7 +63,9 @@ In this section is a closer inspection of desing choises made for the game and s
 
 ### Game startup and intro sequences
 **Game opening:**
+
 <img width="649" height="294" alt="kuva" src="https://github.com/user-attachments/assets/7ca76963-4d19-42a3-8d86-93d0a0aecc15" />
+
 Shows on bootup every time. Features a standard  loading bar and a "Solarpunk" style city that is the end goal of the game and establishes the game's colour pallette. 
 
 
@@ -79,23 +81,29 @@ Resultant screen of the loading screen. This is the main opening screen. The but
 ***
 
 **Intro screen 01:**
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/9b31a649-609a-4aab-bd47-4f8de0541ada" />
+
 The beginning of the game intro sequence. This screen introduces the first NPC: Governor Stone. The wise but weary governor of Climore
 
 ***
 
 **Intro screen 02:**
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/21792ef0-fcb9-49fc-a492-ec0f60a216f2" />
+
 This screen establishes the main conflict of the game's narrative: Climore is in a multi-faceted eco-crisis and the player character is hired as an ecological advisor to save the city.
 
 ***
 
 **Intro screen 03:**
-<img width="1141" height="525" alt="kuva" src="https://github.com/user-attachments/assets/dfb8b73e-02e9-42b6-8896-09ac93d858c7" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/dfb8b73e-02e9-42b6-8896-09ac93d858c7" />
 
 ***
 
 **Avatar creation screen:**
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/fe2e58a5-627c-4bb8-b92f-c64d0859e0d5" />
 
 For the purposes of demonstration the avatar is named Abbeys and has an avatar of a brown haired woman in a suit from this point on.
@@ -104,18 +112,54 @@ For the purposes of demonstration the avatar is named Abbeys and has an avatar o
 
 **Tutorial screen 01**
  
-<img width="1013" height="466" alt="kuva" src="https://github.com/user-attachments/assets/bcacd6e2-0a82-4c83-8268-bdfefb6fd819" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/bcacd6e2-0a82-4c83-8268-bdfefb6fd819" />
 
 This is the start of the tutorial sequence
 
 ***
 
 **Tutorial screen 02**
-<img width="1015" height="468" alt="kuva" src="https://github.com/user-attachments/assets/48c46671-90b8-4ccf-9c4d-518478e650c7" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/48c46671-90b8-4ccf-9c4d-518478e650c7" />
+
 This screen introduces the player avatar's interaction with the world to the player
 
 ***
 
 **Tutorial screen 03: The introduction**
-<img width="1015" height="466" alt="kuva" src="https://github.com/user-attachments/assets/30df6b45-6a5e-401f-9c6a-d18e163539f5" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/30df6b45-6a5e-401f-9c6a-d18e163539f5" />
+
 This scene introduces the rest of the core Non-Player-Character cast.
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/2578f58a-8aa4-43cd-9c58-3f73390cc995" />
+
+The other advisors of Climore:
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/05c7d1b1-8f84-4b87-955b-2bf2fc25f558" />
+
+Rivera, the hopeful but naive Environmentalist
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/2477ba23-b231-4458-862d-0dcbfdda3b84" />
+
+Lancer, the positive and realist financial officer
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/bb59b665-0ce0-4d41-a681-9cb2ce9451d6" />
+
+And Chief Parker the stern and concervetive security officer.
+
+***
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/c9652314-830b-4fc7-9b34-24782a16078b" />
+
+The player is also introduced to the representatives of the people of Climore.
+
+*** 
+
+### Main Gameplay tutorial
+
+**Tutorial Intro 2:**
+
+<img width="1258" height="580" alt="kuva" src="https://github.com/user-attachments/assets/6bc6ceb9-fcf2-49d6-8baf-f2eae2803a7a" />
+
+The governor sets up the tutorial sequence in narrative.
