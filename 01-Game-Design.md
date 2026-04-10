@@ -159,7 +159,14 @@ The player is also introduced to the representatives of the people of Climore.
 ### Main Gameplay tutorial
 
 **Tutorial Intro 2:**
-
-<img width="1258" height="580" alt="kuva" src="https://github.com/user-attachments/assets/6bc6ceb9-fcf2-49d6-8baf-f2eae2803a7a" />
-
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/6bc6ceb9-fcf2-49d6-8baf-f2eae2803a7a" />
+<br/>
 The governor sets up the tutorial sequence in narrative.
+<br/>
+**Tutorial Map 1**
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/5ad28f5d-249a-465c-936a-5edc97e2dbc0" />
+<br/>
+This serves as the player's introduction to the main screen of the the game. It features a stylized representation of Climore with several big areas representing the key areas of a city such as the city center, the local industries and the farmland around the city. These serve as clickable icons to represent these functions in gameplay. These and the city map itself change as a function of gameplay and the story. 
+It intended that, progressing through the episodes alters the buildings to match choices, such as creating solar or wind farms or the filth floating in down the river incrementally dissapearing once both water purification plant is at a sufficient level and the pollutants upstream are dealt wth. This function is not implemented at the moment of writing, but would  
