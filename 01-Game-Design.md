@@ -184,6 +184,7 @@ Resources
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/ba552486-8c06-46b8-8ef6-747d4575bb83" />
 
 Challenge introduction
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/8b224e7d-9530-4bae-9865-8d0d42adf41e" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/c793110e-a4c0-4d9a-9f42-7537de1331ba" />
 <br/>
