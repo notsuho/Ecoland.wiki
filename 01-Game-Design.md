@@ -174,18 +174,18 @@ This serves as the player's introduction to the main screen of the the game. It 
 It intended that, progressing through the episodes alters the buildings to match choices, such as creating solar or wind farms or the filth floating in down the river incrementally dissapearing once both water purification plant is at a sufficient level and the pollutants upstream are dealt wth. This function is not implemented at the moment of writing. It will serve as a way for a player to understand their progress visually.
 <br/>
 <br/>
-*** 
+
 <br/>
-**Gameplay introduction**
+
+## Gameplay introduction
  
 <br/> 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/476aebd1-007d-4289-b219-d8abd01cb3ca" />    
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/618a4a3d-4efb-4a05-a197-b7c5eaeb028f" />
 <br/>
 
-<br/>
-Resources
-<br/>
+**Resources**
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/ba552486-8c06-46b8-8ef6-747d4575bb83" />
 
 **Challenge introduction**
@@ -203,7 +203,7 @@ Resources
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/e981faf2-0ef9-4050-baae-1f398b4f865b" />
 
-***
+
 
 ### Main gameplay
 
