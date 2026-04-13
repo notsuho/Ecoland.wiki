@@ -203,7 +203,10 @@ Challenge introduction
 
 ### Main gameplay
 
+Next up is the breakdown of the key gameplay. As the gameplay loop diagram suggests, the core of the main gameplay divides into two parts, The narrative gameplay of difficult decision making and character interaction.The players narrative choises offer ecopoints, allow spenditure of the points and alter future stories based on choises.
 
 ### Episodes
 
+
 ### Additional challenges
+
