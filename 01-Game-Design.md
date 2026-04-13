@@ -243,8 +243,42 @@ lorem ipsum, info on page and meaning
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/7d2aa80b-f3ee-4a4b-b74e-8d7956d8a9b3" />
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/d713cb08-db53-4f83-ae85-ef311826ac53" />
-<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/1ef10b25-47d9-47fa-8e70-d8d35e65019a" />
+Route examples
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/b930d55f-e212-45d1-a282-0a5b263a8e91" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/8fcb21ad-80fb-486c-9d30-94f34c48da4c" />
 
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/dd2f3caa-a59b-4254-a033-d9c8f1dc2e6a" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/8d6ca984-feb7-4f88-86a8-47e3349d7645" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/4b45f622-e4f7-48e3-9a7a-acbfad3b648b" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/5e860246-62e6-40b6-b350-dc76413c3705" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/86aea0cb-bf77-4ca9-abbd-a1cc8ad75d26" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/02d0cd8c-255f-44e0-b64d-1a3d9f82afca" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/a7caddde-8d78-4d97-ae84-71d09ecc731b" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/bbeef377-09a4-4cf0-a7db-658b374cd97c" />
 
 ### Additional challenges
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/1a8fc4f9-37b9-4f0a-8948-8cc512ae8f23" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/6d534e57-22fc-49b3-8462-577c8ae56999" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/94a40f9c-37d9-44d0-ab16-2987f80f1cae" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/9ba7aa2a-f2ea-4672-a9d3-1f6cbee5e2c3" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/5cedb470-2a5b-478e-9490-85f06fdef4ac" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/3d6ff3db-3a6c-426c-8ae8-1c11027babe9" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/70827cac-7d0f-4a85-bf3e-08fdaf3472d4" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/89a683f8-46ff-481f-8217-60c99d620590" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/89ca7091-29e5-433e-98e1-6eb3b7290ab1" />
+
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/34b40b07-a6b7-4f78-a161-6e22622e7717" />
+
 
