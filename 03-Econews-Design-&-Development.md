@@ -5,8 +5,8 @@ Econews Design and RSS documentation by Econews & Research Team ( JT & SR)
 
 # The story of Rory
 1. Why a panda
-2. What would be in the future
-3. Application of Ai character annotation
+For the purposes of Econews we elected to create an additional character to further motivate the player into the minigame. As it deals with climate information, we created Rory the red panda. Rory came about as a mix of requirements and ideas from the customer's side as well as the idea to put in a cute character to make the mini game feel more like a fun thing to do and to motivate the player via seeing the little friend grow. The red panda was chosen for Rory's character since as an endangered species it  fits thematically to the main themes of the game and brings information on the species' situation. As the user plays Econews, Rory will grow from a tiny baby to a fully grown red panda so the message is reinforced that the user is helping Rory grow and protecting this endangered little friend. 
+In future builds Rory's growth will have more stages and there will be more dialogue relating to the minigame itself. In a later build Rory could even be an A.I. Character that could annotate articles with the player so that comparison between the choices could be made.
 
 
 # Econews Design
@@ -15,7 +15,7 @@ In the initial stages of design, various paper prototypes had been created to te
 
 Clients also indicated that the keyword system seemed useful. They were especially interested in making the keyword-focused part of the idea stronger considering it helps players find the primary themes in each article, see how different environmental topics are related, while discovering more articles that are related to the ones they are reading. This makes the procedure for learning more connected, which causes players to want to investigate issues more deeply instead of just reading one article at a time. The client was also interested in adding statistics that demonstrated how a player's answers compare to those of other players. This would make the experience more connected and informative. Such features would make Econews both fun and educational, along with Rory's growth functions would keep players hooked upon the game while compelling them to carry on playing.
 
-# Using RSS for Econew
+# Using RSS for Econews
 
 An application programming interface (API) is a controlled gateway between systems, that allows them to communicate and exchange information in a structured way. Each has a set of rules and protocols, specifying which requests and data formats can be used. The initial idea was to use Yle’s API to fetch news into Econews for users to read, but there were huge limitations. Yle’s API required licenses and keys and only included teletext or text-TV data (https://developer.yle.fi/). In addition, the request rate was limited (https://developer.yle.fi/tutorial-overview/index.html).
 Using Really Simple Syndication (RSS) was found to be a good option with Yle news. (https://www.rssboard.org/) With RSS, article information could be fetched from Yle’s website in XML format. The fetched data would include the title, link, and description at minimum, but also possibly the publication date, language, category etc (https://www.rssboard.org/rss-specification#whatIsRss). There were found to be some limitations with this too. Based on RSS-feeds provided by Yle, Finnish language news could be fetched in nature or science categories, or all English language news (https://yle.fi/rss) could be fetched. There are some workarounds for this limitation. Either making a custom RSS, filtering the topics based on their category code by using concepts parameters, or scanning the fetched titles and including only those with climate change related keywords.
