@@ -84,7 +84,7 @@ Resultant screen of the loading screen. This is the main opening screen. The but
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/9b31a649-609a-4aab-bd47-4f8de0541ada" />
 
-The beginning of the game intro sequence. This screen introduces the first NPC: Governor Stone. The wise but weary governor of Climore
+The beginning of the game intro sequence. This screen introduces the first NPC: Governor Stone. The wise but weary governor of Climore.
 
 ***
 
@@ -159,12 +159,14 @@ The player is also introduced to the representatives of the people of Climore.
 ### Main Gameplay tutorial
 
 **Tutorial Intro 2:**
+
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/6bc6ceb9-fcf2-49d6-8baf-f2eae2803a7a" />
 <br/>
 The governor sets up the tutorial sequence in narrative.
 <br/>
 **Tutorial Map 1**
+
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/5ad28f5d-249a-465c-936a-5edc97e2dbc0" />
 <br/>
@@ -172,19 +174,21 @@ This serves as the player's introduction to the main screen of the the game. It 
 It intended that, progressing through the episodes alters the buildings to match choices, such as creating solar or wind farms or the filth floating in down the river incrementally dissapearing once both water purification plant is at a sufficient level and the pollutants upstream are dealt wth. This function is not implemented at the moment of writing. It will serve as a way for a player to understand their progress visually.
 <br/>
 <br/>
- ** 
+*** 
 <br/>
 **Gameplay introduction**
-
+ 
+<br/> 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/476aebd1-007d-4289-b219-d8abd01cb3ca" />    
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/618a4a3d-4efb-4a05-a197-b7c5eaeb028f" />
 <br/>
+
 <br/>
 Resources
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/ba552486-8c06-46b8-8ef6-747d4575bb83" />
 
-Challenge introduction
+**Challenge introduction**
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/8b224e7d-9530-4bae-9865-8d0d42adf41e" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/c793110e-a4c0-4d9a-9f42-7537de1331ba" />
@@ -206,44 +210,61 @@ Challenge introduction
 Next up is the breakdown of the key gameplay. As the gameplay loop diagram suggests, the core of the main gameplay divides into two parts, The narrative gameplay of difficult decision making and character interaction.The players narrative choises offer ecopoints, allow spenditure of the points and alter future stories based on choises.
 The other half of the main loop consists of challenges that occur as a function of ingame time.
 
-**Main screen**
+**Main screen **
+ 
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/15821399-3cf6-4e92-83aa-49408506e4cc" />
 <br/>
 The main screen features a top bar UI-element that allows the player to keep track of their five key resources, the achievables in relation to challenges as well as ingame notices. The bottom side of the UI features three key buttons. The play button, the episodes button and the time button. 
 <br/>
-The Play button accesses the secondary gameplay loop's major component: the different minigames the player may use to collect ecopoints. The other two feature the main loop. Episodes, as the name suggests, allows access to the episode selection view and the Time button allows advancement of ingame time.
+The Play button accesses the secondary gameplay loop's major component: the different minigames the player may use to collect ecopoints. The other two feature the main loop. 
+Episodes, as the name suggests, allows access to the episode selection view and the Time button allows advancement of ingame time.
 <br/>
 <br/>
 ### Episodes
 <br/>
-**Episode selection view**
+**Episode selection view **
+
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/c2c4ea09-a40c-4522-860c-8d0d481822ef" />
 <br/>
-The episodes screen info
+The episodes screen is a simple menu that allows the user to select and play narrative episode content. At the moment this version of the game only features a shortened version of the first episode which deals with the event and aftermath of someone dumping their toxic waste into Climore's sewers.
+Future episodes may either link to other episodes to carry on decisions between story beats or exist as self contained experiences that only effect the map and the player's resources. For example if there was an episode dealing with security concerns of climore a player may attempt that first to shore up their security for future events or vice versa.
 <br/>
-**Episode introduction:**
+<br/>
+<br/>
+**Episode introduction: **
+ 
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/e7c45184-084c-49a4-90f2-a128c9800353" />
 <br/> 
-intro info here
+Episodes begin with one of the characters of the game setting up the scenario in the world's terms, priming the player for the rest of the storytelling.
 <br/>
-**Narrative Content**
+<br/>
+**Narrative Content **
+ 
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/1d75baad-31f3-429b-b531-fdced2368689" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/5c904180-371e-4179-9362-feb5ab97fe73" />
 
 
 <br/>
-lorem ipsum, info on page and meaning
+The bulk of episode runtime is character interaction betweent the player character and the npcs. This offers possibilities to deepen the characters and sets up the choices and their potential aftermaths the player may face later in  the episode.
 <br/>
-**Major Choices**
+<br/>
+<br/>
+**Major Choices **
+ 
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/7d2aa80b-f3ee-4a4b-b74e-8d7956d8a9b3" />
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/d713cb08-db53-4f83-ae85-ef311826ac53" />
-Route examples
+<br/>
+The major gameplay feature of the episodes are the key decisions that alter the storyline in the episodes. Here is the key choice of the shortened first episode, in the latter picture the first option is chosen.
+<br/>
+**Route examples **
+
+<br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/b930d55f-e212-45d1-a282-0a5b263a8e91" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/8fcb21ad-80fb-486c-9d30-94f34c48da4c" />
 
