@@ -221,11 +221,12 @@ The Play button accesses the secondary gameplay loop's major component: the diff
 Episodes, as the name suggests, allows access to the episode selection view and the Time button allows advancement of ingame time.
 <br/>
 <br/>
-### Episodes
-<br/>
-**Episode selection view **
 
-<br/>
+### Episodes
+
+**Episode selection view**
+
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/c2c4ea09-a40c-4522-860c-8d0d481822ef" />
 <br/>
 The episodes screen is a simple menu that allows the user to select and play narrative episode content. At the moment this version of the game only features a shortened version of the first episode which deals with the event and aftermath of someone dumping their toxic waste into Climore's sewers.
@@ -233,7 +234,8 @@ Future episodes may either link to other episodes to carry on decisions between 
 <br/>
 <br/>
 <br/>
-**Episode introduction: **
+
+**Episode introduction:**
  
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/e7c45184-084c-49a4-90f2-a128c9800353" />
@@ -241,7 +243,8 @@ Future episodes may either link to other episodes to carry on decisions between 
 Episodes begin with one of the characters of the game setting up the scenario in the world's terms, priming the player for the rest of the storytelling.
 <br/>
 <br/>
-**Narrative Content **
+
+**Narrative Content:**
  
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/1d75baad-31f3-429b-b531-fdced2368689" />
@@ -262,21 +265,42 @@ The bulk of episode runtime is character interaction betweent the player charact
 <br/>
 The major gameplay feature of the episodes are the key decisions that alter the storyline in the episodes. Here is the key choice of the shortened first episode, in the latter picture the first option is chosen.
 <br/>
-**Route examples **
-
 <br/>
+
+**Route examples:**
+
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/b930d55f-e212-45d1-a282-0a5b263a8e91" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/8fcb21ad-80fb-486c-9d30-94f34c48da4c" />
+<br/>
+At a choice the player may spend or gain resources to accomplish the necessary actions, Not having resources for an option denies it. If this blocks both one choice is made available. Here Rivera would gather volunteers for example but the Chief's option would not be possible.
+<br/>
+<br/>
+
+**Progress**
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/dd2f3caa-a59b-4254-a033-d9c8f1dc2e6a" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/8d6ca984-feb7-4f88-86a8-47e3349d7645" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/4b45f622-e4f7-48e3-9a7a-acbfad3b648b" />
 
+
+**The consequences 1**
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/5e860246-62e6-40b6-b350-dc76413c3705" />
+
+<br/>
+
+
+<br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/86aea0cb-bf77-4ca9-abbd-a1cc8ad75d26" />
 
+**The consequences 2**
+
+<br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/02d0cd8c-255f-44e0-b64d-1a3d9f82afca" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/a7caddde-8d78-4d97-ae84-71d09ecc731b" />
+
+**The results**
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/bbeef377-09a4-4cf0-a7db-658b374cd97c" />
 
@@ -286,6 +310,8 @@ The major gameplay feature of the episodes are the key decisions that alter the 
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/6d534e57-22fc-49b3-8462-577c8ae56999" />
 
+**Assignment and decisions**
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/94a40f9c-37d9-44d0-ab16-2987f80f1cae" />
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/9ba7aa2a-f2ea-4672-a9d3-1f6cbee5e2c3" />
@@ -294,9 +320,13 @@ The major gameplay feature of the episodes are the key decisions that alter the 
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/3d6ff3db-3a6c-426c-8ae8-1c11027babe9" />
 
+**Challenge completion**
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/70827cac-7d0f-4a85-bf3e-08fdaf3472d4" />
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/89a683f8-46ff-481f-8217-60c99d620590" />
+
+**The rewards and achievables**
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/89ca7091-29e5-433e-98e1-6eb3b7290ab1" />
 
