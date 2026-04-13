@@ -165,6 +165,7 @@ The player is also introduced to the representatives of the people of Climore.
 <br/>
 The governor sets up the tutorial sequence in narrative.
 <br/>
+
 **Tutorial Map 1**
 
 <br/>
@@ -210,7 +211,7 @@ It intended that, progressing through the episodes alters the buildings to match
 Next up is the breakdown of the key gameplay. As the gameplay loop diagram suggests, the core of the main gameplay divides into two parts, The narrative gameplay of difficult decision making and character interaction.The players narrative choises offer ecopoints, allow spenditure of the points and alter future stories based on choises.
 The other half of the main loop consists of challenges that occur as a function of ingame time.
 
-**Main screen **
+**Main screen**
  
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/15821399-3cf6-4e92-83aa-49408506e4cc" />
@@ -256,7 +257,8 @@ The bulk of episode runtime is character interaction betweent the player charact
 <br/>
 <br/>
 <br/>
-**Major Choices **
+
+**Major Choices**
  
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/7d2aa80b-f3ee-4a4b-b74e-8d7956d8a9b3" />
