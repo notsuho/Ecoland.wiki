@@ -197,15 +197,53 @@ Challenge introduction
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/2d3e005f-3d8c-4b3b-9f0e-02c7db91223f" />
 <br/>
-<img width="1109" height="511" alt="kuva" src="https://github.com/user-attachments/assets/e981faf2-0ef9-4050-baae-1f398b4f865b" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/e981faf2-0ef9-4050-baae-1f398b4f865b" />
 
 ***
 
 ### Main gameplay
 
 Next up is the breakdown of the key gameplay. As the gameplay loop diagram suggests, the core of the main gameplay divides into two parts, The narrative gameplay of difficult decision making and character interaction.The players narrative choises offer ecopoints, allow spenditure of the points and alter future stories based on choises.
+The other half of the main loop consists of challenges that occur as a function of ingame time.
 
+**Main screen**
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/15821399-3cf6-4e92-83aa-49408506e4cc" />
+<br/>
+The main screen features a top bar UI-element that allows the player to keep track of their five key resources, the achievables in relation to challenges as well as ingame notices. The bottom side of the UI features three key buttons. The play button, the episodes button and the time button. 
+<br/>
+The Play button accesses the secondary gameplay loop's major component: the different minigames the player may use to collect ecopoints. The other two feature the main loop. Episodes, as the name suggests, allows access to the episode selection view and the Time button allows advancement of ingame time.
+<br/>
+<br/>
 ### Episodes
+<br/>
+**Episode selection view**
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/c2c4ea09-a40c-4522-860c-8d0d481822ef" />
+<br/>
+The episodes screen info
+<br/>
+**Episode introduction:**
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/e7c45184-084c-49a4-90f2-a128c9800353" />
+<br/> 
+intro info here
+<br/>
+**Narrative Content**
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/1d75baad-31f3-429b-b531-fdced2368689" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/5c904180-371e-4179-9362-feb5ab97fe73" />
+
+
+<br/>
+lorem ipsum, info on page and meaning
+<br/>
+**Major Choices**
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/7d2aa80b-f3ee-4a4b-b74e-8d7956d8a9b3" />
+<br/>
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/d713cb08-db53-4f83-ae85-ef311826ac53" />
+<img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/1ef10b25-47d9-47fa-8e70-d8d35e65019a" />
 
 
 ### Additional challenges
