@@ -186,12 +186,14 @@ In this section, the player is introduced to the main gameplay of the game. This
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/476aebd1-007d-4289-b219-d8abd01cb3ca" />    
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/618a4a3d-4efb-4a05-a197-b7c5eaeb028f" />
 <br/>
+<br/>
 
 **Resources**
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/ba552486-8c06-46b8-8ef6-747d4575bb83" />
 <br/>
 The player may view the status of the city of Climore and the available resources that the player may use to better understand where they are at.  
+<br/>
 <br/>
 
 **Challenge introduction**
@@ -203,6 +205,7 @@ The player may view the status of the city of Climore and the available resource
 <br/>
 In this particular case the player clicks on the desertified area outiside climore and finds the tree planting effort. This tutorial challenge deals with de-desertification of the areas outside the city. To aid the player, ecologist Rivera guides the player through the challenge. 
 <br/>
+<br/>
 
 **Challenge gameplay tutorial**
 
@@ -211,11 +214,18 @@ In this particular case the player clicks on the desertified area outiside climo
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/2d3e005f-3d8c-4b3b-9f0e-02c7db91223f" />
 <br/>
+This section teaches the player the main gameplay of the challenges. This taking the form of detailed decision making on individual issues facing Climore. The player is encouraged to research their options with the provided information tabs and then to make educated decisions based on those and the input of the other advisors. 
+<br/>
+<br/>
 
 **End of the tutorial**
 
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/e981faf2-0ef9-4050-baae-1f398b4f865b" />
+<br/>
+As the player claims the reward for the first challenge they solve, the tutorial comes to an end and the player is progressed to the main screen of the game and is ready to take on the game's main gameplay.
+<br/>
+<br/>
 
 *** 
 
