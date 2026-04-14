@@ -147,7 +147,7 @@ And Chief Parker the stern and concervetive security officer.
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/c9652314-830b-4fc7-9b34-24782a16078b" />
 
-The player is also introduced to the representatives of the people of Climore.
+The player is also introduced to the representatives of the people of Climore. These serve as nondescript side characters for story segments.
 
 *** 
 
@@ -159,6 +159,7 @@ The player is also introduced to the representatives of the people of Climore.
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/6bc6ceb9-fcf2-49d6-8baf-f2eae2803a7a" />
 <br/>
 The governor sets up the tutorial sequence in narrative.
+<br/>
 <br/>
 
 **Tutorial Map 1**
