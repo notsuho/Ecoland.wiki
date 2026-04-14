@@ -179,7 +179,9 @@ It intended that, progressing through the episodes alters the buildings to match
 <br/>
 
 ## Gameplay introduction
- 
+
+<br/>
+In this section, the player is introduced to the main gameplay of the game. This being the challenges.   
 <br/> 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/476aebd1-007d-4289-b219-d8abd01cb3ca" />    
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/618a4a3d-4efb-4a05-a197-b7c5eaeb028f" />
@@ -188,6 +190,9 @@ It intended that, progressing through the episodes alters the buildings to match
 **Resources**
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/ba552486-8c06-46b8-8ef6-747d4575bb83" />
+<br/>
+The player may view the status of the city of Climore and the available resources that the player may use to better understand where they are at.  
+<br/>
 
 **Challenge introduction**
 
@@ -195,12 +200,20 @@ It intended that, progressing through the episodes alters the buildings to match
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/c793110e-a4c0-4d9a-9f42-7537de1331ba" />
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/16b1189b-1160-4f23-91e7-3995de5d882d" />
-
 <br/>
+In this particular case the player clicks on the desertified area outiside climore and finds the tree planting effort 
+<br/>
+
+**Challenge gameplay tutorial**
+
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/ebe900bc-0e90-4612-8520-74f46f5c1661" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/25f3cb08-f6a7-4104-8350-8eacd4686600" />
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/2d3e005f-3d8c-4b3b-9f0e-02c7db91223f" />
+<br/>
+
+**End of the tutorial**
+
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/e981faf2-0ef9-4050-baae-1f398b4f865b" />
 
