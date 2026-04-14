@@ -201,7 +201,7 @@ The player may view the status of the city of Climore and the available resource
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/16b1189b-1160-4f23-91e7-3995de5d882d" />
 <br/>
-In this particular case the player clicks on the desertified area outiside climore and finds the tree planting effort 
+In this particular case the player clicks on the desertified area outiside climore and finds the tree planting effort. This tutorial challenge deals with de-desertification of the areas outside the city. To aid the player, ecologist Rivera guides the player through the challenge. 
 <br/>
 
 **Challenge gameplay tutorial**
