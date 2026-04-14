@@ -204,7 +204,7 @@ It intended that, progressing through the episodes alters the buildings to match
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/e981faf2-0ef9-4050-baae-1f398b4f865b" />
 
-
+*** 
 
 ### Main gameplay
 
@@ -221,6 +221,9 @@ The main screen features a top bar UI-element that allows the player to keep tra
 The Play button accesses the secondary gameplay loop's major component: the different minigames the player may use to collect ecopoints. The other two feature the main loop. 
 Episodes, as the name suggests, allows access to the episode selection view and the Time button allows advancement of ingame time.
 <br/>
+<br/>
+
+*** 
 <br/>
 
 ### Episodes
@@ -284,7 +287,10 @@ At a choice the player may spend or gain resources to accomplish the necessary a
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/dd2f3caa-a59b-4254-a033-d9c8f1dc2e6a" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/8d6ca984-feb7-4f88-86a8-47e3349d7645" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/4b45f622-e4f7-48e3-9a7a-acbfad3b648b" />
-
+<br/>
+After a choice the player can progress the ingame time to continue observing the ingame events and progressing challenges.
+<br/>
+<br/>
 
 **The consequences 1**
 
@@ -292,25 +298,49 @@ At a choice the player may spend or gain resources to accomplish the necessary a
 
 <br/>
 
-
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/86aea0cb-bf77-4ca9-abbd-a1cc8ad75d26" />
+<br/>
+<br/>
+After the project started in the narrative completes, the player is met with the gameplay consequences of their actions as the project causes their resources to shift. Here are the results the player receives when choosing Chief Parker's option where the culprit is identified and arrested, but some ecological damage to waterways is however done.
+<br/>
+<br/>
+<br/>
 
 **The consequences 2**
 
 <br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/02d0cd8c-255f-44e0-b64d-1a3d9f82afca" />
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/a7caddde-8d78-4d97-ae84-71d09ecc731b" />
+<br/>
+Here on the other hand are the results the player gets when choosing Ecologist Rivera's plan. The culprit of the spill gets away, but the damage to the waterways is contained and made minimal.
+This is the current extent, but sometimes leaves behind "Flags" for things to happen later. For example the here if the culprit isn't caught, the player may in a latter event encur water loss as he repeats his offence. 
+<br/>
 
 **The results**
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/bbeef377-09a4-4cf0-a7db-658b374cd97c" />
 
+<br/>
+This is the end of the episode for now, but the intention would be for the episodes to be longer. This particular one could have second choices for each path for the actual operation of investigation or cleanup and an additional third choice in dealing with how the people of Climore react to the player's actions.
+At the end of an episode the player receives rewards such as big sums of Ecopoint resources, money, or workers.
+
+<br/>
+
 ### Additional challenges
+
+As a function of the ingame clock, the player will meet further challenges to the future of Climore. These will be more granular and specific choices and plans for improving the city in contrast to the more dramatic large scale choices of the narrative content. These focus on the realities of ecologic efforts actual ecologists face in fighting the onward march of climate change
+<br/>
+<br/>
+
+**Start of a challenge**
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/1a8fc4f9-37b9-4f0a-8948-8cc512ae8f23" />
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/6d534e57-22fc-49b3-8462-577c8ae56999" />
+<br/>
+In the start of a challenge the area of the city in question will glow to let the player know that something is happening there. Upon a click, one of the other advisors pops up to bring the player up to speed on the matter at hand. Challenge intiation means will vary. Some appear in this manner, some trigger based on flags the story has set up and for some the player may start them proactively once the situation allows it.
+<br/>
 
 **Assignment and decisions**
 
@@ -321,17 +351,25 @@ At a choice the player may spend or gain resources to accomplish the necessary a
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/5cedb470-2a5b-478e-9490-85f06fdef4ac" />
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/3d6ff3db-3a6c-426c-8ae8-1c11027babe9" />
+<br/>
+As in the tutorial, the challenges take the form of detailed propositions on how the challenge could be solved and the resources the implementation will take. The player may make these decisions based on the little info option in the choices themselves as well as the opinions of the other advisors on the matter at hand. 
+<br/>
 
 **Challenge completion**
 
+<br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/70827cac-7d0f-4a85-bf3e-08fdaf3472d4" />
-
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/89a683f8-46ff-481f-8217-60c99d620590" />
+<br/>
+After the alloted time is traversed, the challenge ends and is concidered completed.
+<br/>
+<br/>
 
 **The rewards and achievables**
 
+<br/>
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/89ca7091-29e5-433e-98e1-6eb3b7290ab1" />
-
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/34b40b07-a6b7-4f78-a161-6e22622e7717" />
-
+<br/>
+In the end completing challenges will open up achievables and rewards to the player. Some will just open from completing challenges, others from optimal performance in completing the challenges. 
 
