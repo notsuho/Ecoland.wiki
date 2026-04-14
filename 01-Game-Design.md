@@ -1,10 +1,5 @@
 Game Loop Design Documentation By Design and Documentation Team (AK & MA)
 
-1. What the user is doing with bullet points
-2. Not just the text
-3. Game screenshots
-4. Why we choose what thing
-
 
 
 # Discussion of the existing prototype 
