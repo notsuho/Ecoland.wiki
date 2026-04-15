@@ -1,19 +1,21 @@
 # Ecoland: Econews Documentation
 
-## Game story
+## Brief Game Concept
 
 
-A serious game named Ecoland is developed to increase awareness of climate change. The story is based in the fictional city named Climore. In the game the player act as the advisor who will tackle multifaceted climate and environmental challenges currently surrounding the fictional city. The game consists of multiple game loops and smaller challenges designed as minigames. One such minigame is Econews  - a climate news annotation minigame; the aim of this minigame is both to 1) inform and educate players about relevant news on climate, sustainability, and environment, and 2) collect research data about the news by asking players to categorize them in predefined categories or topics. The idea of the Econews minigame is in more detailed described here 
-
-https://github.com/UXLAB-OULU/Econews
-
-In Econews, a virtual animal assists the player in annotating the climate news and makes the experience more fun and engaging. 
-
-The conceptual version of the interactive game can be found in Figma. The implementation of the functional game using Unity is currently ongoing. 
-
-(Target User: Anyone who is interested in climate change, environmental sustainability, and has an interest in games, youth 16+and adults) 
+A serious game called Ecoland is designed to raise awareness of climate change. The story is set in the fictional city of Climore. In the game, the player acts as an advisor who will tackle multifaceted climate and environmental challenges facing the fictional city. The game consists of multiple game loops and smaller challenges, each designed as a minigame. One such minigame is Econews ([USLAB-OULU Econews](https://github.com/UXLAB-OULU/Econews))  - a climate news annotation minigame; the aim of this minigame is both to
+> 1) Inform and educate players about relevant news on climate, sustainability, and the environment
+> 2) Collect research data about the news by asking players to categorize them in predefined categories or topics. The idea of the Econews minigame is in more fully described here 
 
 
+
+In Econews, a virtual animal assists the player in annotating climate news, making the experience more fun and engaging. 
+
+The conceptual version of the interactive game is available in Figma. The implementation of the functional game using Unity is currently ongoing. 
+
+**Target User:** Anyone who is interested in climate change, environmental sustainability, and has an interest in games, youth 16+, and adults) 
+
+The links the documentation of Ecoland: Econews development documentation on three different aspects
 ***
 
 > [Game Design](https://github.com/notsuho/Ecoland/wiki/01-Game-Design)
