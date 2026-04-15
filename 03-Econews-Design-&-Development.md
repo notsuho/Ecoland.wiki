@@ -1,7 +1,7 @@
 Econews Design and RSS documentation by Econews & Research Team ( JT & SR)
 
 
-# The story of Rory
+# The Story of Rory
 
 For the purposes of including Rory in Econews as an additional character to further motivate the player in this minigame. As it deals with climate information annotation, we created Rory the red panda. Rory came about as a mix of requirements and ideas from the customer's side, along with the idea of adding a cute character to make the mini game feel more like a fun thing to do and to motivate the player by watching the little friend grow. The red panda was chosen for Rory's character since as an endangered species it  fits thematically to the main themes of the game and brings information on the species' situation. As the user plays Econews, Rory will grow from a tiny baby to a fully grown red panda so the message is reinforced that the user is helping Rory grow and protecting this endangered little friend. 
 
