@@ -2,8 +2,8 @@ Game Loop Design Documentation By Design and Documentation Team (AK & MA)
 
 
 
-# Discussion of the existing prototype 
-The prototype created by the consultant (Anjalee) of the project for her master’s thesis will serve as both the basis and a guideline for the improvement project. As it stands, it is less a play experience but more a tour of the features in a theorized tablet game. It does include the entire tutorial sequence with dialogue, some interaction with the characters of the game, and a small touch into the main gameplay loop as well as the minigame selection available to the player. However, based on what is shown of the main loop, some things regarding how it is supposed to work in the grand scheme of things, so some revision may be required. Additionally, a client representative mentioned in the kickoff meeting that some intractability could be added to the tutorial, such as dialogue options. This can be considered a “nice to have” feature.
+# Discussion of the Existing Prototype 
+The prototype created by the consultant (Anjalee) of the project for her master’s thesis will serve as both the basis and a guideline for the improvement of the project. As it stands, it is less a play experience but more a tour of the features in a theorized tablet game. It does include the entire tutorial sequence with dialogue, some interaction with the characters of the game, and a small touch into the main gameplay loop, as well as the minigame selection available to the player. However, based on what is shown of the main loop, some things regarding how it is supposed to work in the grand scheme of things, so some revision may be required. Additionally, a client representative mentioned in the kickoff meeting that some intractability could be added to the tutorial, such as dialogue options. This can be considered a “nice to have” feature.
 
  
 
@@ -38,7 +38,7 @@ The primary gameplay loop is described in the thesis on a high level as the play
 For the prototype, this means the scope shall be a short simulation of some normal gameplay and one round of Econews. The aim is to have the prototype for the customer in the first week of march (before or on March 8th).
 
 # Game play and game loop in Figma prototype
-When the Figma prototype starts, the player is prompted with two options first, Intro and Skip Intro. If the player presses Intro button
+When the Figma prototype starts, the player is prompted with two options first, ****Intro ****and ****Skip Intro****. If the player presses Intro button
 Then the game enters into the introduction mode, where the player gets the background of the game scenario. Then the player can put the user id and select their avatar. Then the game proceeds into tutorial part where all the NPCs of the game introduce themselves. Once the player is done with this part, and agrees to go forward, then the game play tutorial begins, where the player gets the idea of available resources of Ecoland, starting a challenge, resources allocating to solve that challenge, then how to navigate the minigames and other necessary menus.
 
 If the payer presses Skip Intro or ends the tutorial part, then the game lands to the home menu.
@@ -48,7 +48,7 @@ If the payer presses Skip Intro or ends the tutorial part, then the game lands t
 <img width="752" height="752" alt="image" src="https://github.com/user-attachments/assets/3e9b196f-6531-4275-a7f3-a82d103e3349" />
 
 ### Primary loop:
-The primary game loop consists of two ways, firstly Daily challenges are provided to the player related to environment or Ecoland based on time shift concept described in earlier, with time the types of challenges rotate, and according to the situation displayed, the player takes necessary steps to solve that problem. On the other hand the episodic one concept described in section 1, where the player starts to play each episodes, then according to the player’s decision the gameplay proceeds, and story line /narratives continuous.
+The primary game loop consists of two ways, firstly Daily challenges are provided to the player related to environment or Ecoland based on time shift concept described in earlier, with time the types of challenges rotate, and according to the situation displayed, the player takes necessary steps to solve that problem. On the other hand the episodic one concept described above, where the player starts to play each episodes, then according to the player’s decision the gameplay proceeds, and story line /narratives continuous.
  
 ### Secondary loop:
 In the secondary game loop, the players have access to multiple minigames, each minigame comes with unique gameplay interactions, here the Econews feature is primarily implemented. The players have access to the minigames all the time, and by playing over and over they can accumulate points which can be used in solving other in game situations.
