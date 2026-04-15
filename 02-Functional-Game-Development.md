@@ -13,7 +13,7 @@ There was also a matter of the database as mentioned in the project plan’s sof
 
 For IDE use, we recommend no enforced choice: i.e., team members may use what they are most comfortable with. As a lot of the work will be done in the Unity Editor, this will leave mainly the scripting to be carried out in IDE, the programming language for this in Unity is generally C#.
 
-# Github Repository
+# GitHub Repository
 Has now been added, both game team members have been added as collaborators, rest of the PG members can be added if needed. In case the customer wants it (And PG team approves the decision), they can also be given view-only rights to the repository if they have a GitHub account they can use for this purpose. This will also help with the later project steps after deliverables, so the customer can fork the project repository in its final state for future use or sharing.
 
 # Steering Group 2 update (Game Development Begining)
