@@ -9,6 +9,13 @@ In future builds Rory's growth will have more stages and there will be more dial
 
 **Rory figures:**
 
+The Rory pictures were generated using Canva Dream Lab.
+Some Example prompts:
+1. Generate a simple image of a baby red panda sitting down, holding a piece of paper like a news reporter, and looking towards the viewer of the image
+2. Generate a simple image of a baby red panda standing up with its front paws up in the air, with a happy expression, eyes closed and mouth slightly open and smiling, like they were celebrating an achievement. Note that 
+3. Generate a simple image of a baby red panda standing up with its front paws up in the air, with a happy expression, eyes closed and mouth slightly open and smiling, like they were celebrating an achievement. Note that -1
+4. Generate a simple small image of a baby red panda sitting down, holding a piece of paper like a news reporter, and looking towards the viewer of the image (2)
+
 ***
 <img width="450" height="600" alt="rory2_celebrating" src="https://github.com/user-attachments/assets/09245c98-81a3-47be-942b-cb8e196e751c" />
 
