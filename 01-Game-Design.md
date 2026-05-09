@@ -74,7 +74,7 @@ Shows on bootup every time. Features a standard  loading bar and a "Solarpunk" s
 
 <img width="573" height="246" alt="kuva" src="https://github.com/user-attachments/assets/73cf1ed0-eb88-4e2b-9b9c-09446f15f420" />
 
-Resultant screen of the loading screen. This is the main opening screen. The buttons are prototype versions, in a later stage these are replaced by an "Enter Ecoland" button on regular boot up and a "Begin your journey" button.
+Resultant screen of the loading screen. This is the main opening screen. These buttons are in the current versions, but this is not the best game UI design practice, in a later stage these needs to be replaced by an "Enter Ecoland" button on regular boot up and a "Begin your journey" button.
 
 ***
 
