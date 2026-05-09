@@ -136,7 +136,7 @@ The other advisors of Climore:
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/05c7d1b1-8f84-4b87-955b-2bf2fc25f558" />
 
-Rivera, the hopeful but naive Environmentalist
+Rivera, the hopeful and energetic Environmentalist
 
 <img width="573" height="263" alt="kuva" src="https://github.com/user-attachments/assets/2477ba23-b231-4458-862d-0dcbfdda3b84" />
 
