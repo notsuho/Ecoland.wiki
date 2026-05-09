@@ -3,7 +3,7 @@ Game Loop Design Documentation By Design and Documentation Team (AK & MA)
 
 
 # Discussion of the Existing Prototype 
-The prototype created by the consultant (Anjalee) of the project for her master’s thesis will serve as both the basis and a guideline for the improvement of the project. As it stands, it is less a play experience but more a tour of the features in a theorized tablet game. It does include the entire tutorial sequence with dialogue, some interaction with the characters of the game, and a small touch into the main gameplay loop, as well as the minigame selection available to the player. However, based on what is shown of the main loop, some things regarding how it is supposed to work in the grand scheme of things, so some revision may be required. Additionally, a client representative mentioned in the kickoff meeting that some intractability could be added to the tutorial, such as dialogue options. This can be considered a “nice to have” feature.
+The prototype created by the consultant (Anjalee) of the project for her master’s thesis will serve as both the basis and a guideline for the improvement of the project. As it stands, it is less a play experience but more a tour of the features in a theorized tablet game. It does include the entire tutorial sequence with dialogue, some interaction with the characters of the game, and a small touch into the main gameplay loop, as well as the minigame selection available to the player. However, in practice, the main game loop of the game is still missing mostly, so the game concept needs to be revised from the thesis, and the main game loop needs to be added to the Ecoland game, which matches with the overall theme of the game. Additionally, a client representative mentioned in the kickoff meeting that some intractability could be added to the tutorial, such as dialogue options. This can be considered a “nice to have” feature.
 
  
 
@@ -26,7 +26,7 @@ The improvement itself will have three key inspirations to guide the full implem
 2. The Project Group’s experience with similar and even different games. 
 3. User testing
 
-Due to time constraints, the prototype will be built based on the first two principles alone. According to the thesis in question, the four key concepts are:
+Due to time constraints, the prototype will be built based on the first two principles alone. According to the thesis in question and based on the stage-engagement model (Rajanen, 2021), the four key concepts are:
 > * Facilitate initial engagement and climate communication: introduce climate  change-related challenges through accessible and visually interactive gameplay to create curiosity and attract players to the topic of sustainability.
 > * Support learning and awareness of climate change: enable players to acquire  fundamental knowledge on climate science, sustainability, mitigation/adaptation strategies through interactive challenges, minigames, and narratives.
 > * Provide simulated environments for experiential learning: allow players to  explore real-world climate scenarios through the game, encouraging critical  thinking, problem-solving and reflection on the environmental, social and  economic impacts of different decisions.
