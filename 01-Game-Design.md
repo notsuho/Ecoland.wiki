@@ -35,26 +35,29 @@ and actions.
 
 
 The primary gameplay loop is described in the thesis on a high level as the player being presented with a set of tasks and challenges by the non-player characters according to their specialisms, and the player makes choices and sees their consequences. How this practically happens is not addressed. Based on this and the emphasis on Narrative and Engagement in the thesis, we believe that of our brainstormed solutions, the Clock control and the episode model may be the best solutions; however, there is a need to summarize that with the concept of the daily login evaluation mentioned in the thesis.
-For the prototype, this means the scope shall be a short simulation of some normal gameplay and one round of Econews. The aim is to have the prototype for the customer in the first week of march (before or on March 8th).
+For the prototype, this means the scope shall be a short simulation of some normal gameplay and one round of Econews. The aim is to have the prototype for the customer in the first week of March (before or on March 8th).
+
+### Reference:
+Rajanen, D. (2021). Interactive and participatory media for public engagement with climate change: A systematic literature review and an integrative model. INTERACT 5, University of Oulu.
 
 # Game play and game loop in Figma prototype
 When the Figma prototype starts, the player is prompted with two options first, ****Intro ****and ****Skip Intro****. If the player presses Intro button
-Then the game enters into the introduction mode, where the player gets the background of the game scenario. Then the player can put the user id and select their avatar. Then the game proceeds into tutorial part where all the NPCs of the game introduce themselves. Once the player is done with this part, and agrees to go forward, then the game play tutorial begins, where the player gets the idea of available resources of Ecoland, starting a challenge, resources allocating to solve that challenge, then how to navigate the minigames and other necessary menus.
+Then the game enters into the introduction mode, where the player gets the background of the game scenario. Then the player can put the user id and select their avatar. Then the game proceeds into the tutorial part where all the NPCs of the game introduce themselves. Once the player is done with this part and agrees to go forward, then the gameplay tutorial begins, where the player gets the idea of available resources of Ecoland, starting a challenge, allocating resources to solve that challenge, and then learns how to navigate the minigames and other necessary menus.
 
-If the payer presses Skip Intro or ends the tutorial part, then the game lands to the home menu.
+If the player presses Skip Intro or ends the tutorial part, then the game lands on the home menu.
 
-
+In the figure below, two gameplay loops are presented. In the center, the core (primary) gameplay loop shows the main actions in the game that engage the players to play the game regularly. In action, the player solves challenges in the game by progressing through an episode of time, and unlocking more episodes by completing the previous ones, and/or solving problems that appear along the way. The secondary loop supports the main loop by gathering resources and abilities (e.g., eco-points, workers) when playing different minigames, including Econews. 
  
 <img width="752" height="752" alt="image" src="https://github.com/user-attachments/assets/3e9b196f-6531-4275-a7f3-a82d103e3349" />
 
 ### Primary loop:
-The primary game loop consists of two ways, firstly Daily challenges are provided to the player related to environment or Ecoland based on time shift concept described in earlier, with time the types of challenges rotate, and according to the situation displayed, the player takes necessary steps to solve that problem. On the other hand the episodic one concept described above, where the player starts to play each episodes, then according to the player’s decision the gameplay proceeds, and story line /narratives continuous.
+The primary gameplay loop consists of two ways, firstly, daily challenges are provided to the player related to the environment or Ecoland based on the time shift concept described earlier. With time, the types of challenges rotate, and according to the situation displayed, the player takes necessary steps to solve that problem. On the other hand, the episodic concept described above, where the player starts to play each episode, then according to the player’s decision, the gameplay proceeds, and the storyline/narratives continuous.
  
 ### Secondary loop:
-In the secondary game loop, the players have access to multiple minigames, each minigame comes with unique gameplay interactions, here the Econews feature is primarily implemented. The players have access to the minigames all the time, and by playing over and over they can accumulate points which can be used in solving other in game situations.
+In the secondary gameplay loop, the players have access to multiple minigames, each minigame comes with unique gameplay interactions, here the Econews feature is primarily implemented. The players have access to the minigames all the time, and by playing over and over they can accumulate points which can be used in solving other in game situations.
  
 # Dissection of the design:
-In this section is a closer inspection of desing choises made for the game and some of the reasoning behind these choices
+In this section is a closer inspection of design choices made for the game and some of the reasoning behind these choices
 
 ### Game startup and intro sequences
 **Game opening:**
